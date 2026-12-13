@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal Operasional</title>
+<meta name="description" content="Satu pintu untuk semua aplikasi operasional.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧭</text></svg>">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('portal-theme')||'auto'}catch(e){document.documentElement.dataset.theme='auto'}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="app">
+  <aside>
+    <span class="brand">Portal Operasional</span>
+    <nav id="sideNav" aria-label="Menu"></nav>
+  </aside>
+  <main>
+    <header>
+      <div class="hello">
+        <span class="eyebrow">Portal Operasional</span>
+        <h1 id="greeting">Selamat datang</h1>
+        <p>Satu pintu untuk semua aplikasi. Pilih aplikasi yang dibutuhkan.</p>
+      </div>
+      <div class="seg" role="group" aria-label="Pilih tema">
+        <button type="button" data-theme-btn="auto">Otomatis</button>
+        <button type="button" data-theme-btn="light">Terang</button>
+        <button type="button" data-theme-btn="dark">Gelap</button>
+      </div>
+    </header>
+    <section>
+      <h2>Aplikasi</h2>
+      <div class="grid" id="apps"></div>
+    </section>
+    <section>
+      <h2>Pintasan</h2>
+      <div class="chips" id="chips"></div>
+    </section>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
